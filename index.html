@@ -1,688 +1,114 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
 <head>
-  <meta charset="UTF-8">
-  <meta http-equiv="X-UA-Compatible" content="IE=edge">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Utsav Soni | Full Stack Developer</title>
-
-  <!--
-    - favicon
-  -->
-  <link rel="shortcut icon" href="./assets/images/logo.ico" type="image/x-icon">
-
-  <!--
-    - custom css link
-  -->
-  <link rel="stylesheet" href="./assets/css/style.css">
-
-  <!--
-    - google font link
-  -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Utsav Soni’s portfolio of AI-powered applications, full-stack projects, and backend engineering work.">
+<title>Utsav Soni | Software Engineering Portfolio</title>
+<link rel="stylesheet" href="assets/css/style.css">
 </head>
-
 <body>
-
-  <!--
-    - #MAIN
-  -->
-
-  <main>
-
-    <!--
-      - #SIDEBAR
-    -->
-
-    <aside class="sidebar" data-sidebar>
-
-      <div class="sidebar-info">
-
-        <figure class="avatar-box">
-          <img src="./assets/images/my-avatar.png" alt="Richard hanrick" width="80">
-        </figure>
-
-        <div class="info-content">
-          <h1 class="name" title="UTSAV SONI">UTSAV SONI</h1>
-
-          <p class="title">Problem Solver and Full Stack Developer</p>
-        </div>
-
-        <button class="info_more-btn" data-sidebar-btn>
-          <span>Show Contacts</span>
-
-          <ion-icon name="chevron-down"></ion-icon>
-        </button>
-
-      </div>
-
-      <div class="sidebar-info_more">
-
-        <div class="separator"></div>
-
-        <ul class="contacts-list">
-
-          <li class="contact-item">
-
-            <div class="icon-box">
-              <ion-icon name="mail-outline"></ion-icon>
-            </div>
-
-            <div class="contact-info">
-              <p class="contact-title">Email</p>
-
-              <a href="mailto:utsavsonimrj@gmail.com" class="utsavsonimrj@gmail.com">utsavsonimrj@gmail.com</a>
-            </div>
-
-          </li>
-
-          <li class="contact-item">
-
-            <div class="icon-box">
-              <ion-icon name="phone-portrait-outline"></ion-icon>
-            </div>
-
-            <div class="contact-info">
-              <p class="contact-title">Phone</p>
-
-              <a href="tel:+12133522795" class="contact-link">+91 9794430042</a>
-            </div>
-
-          </li>
-
-        </ul>
-
-        <div class="separator"></div>
-
-        <ul class="social-list">
-
-          <li class="social-item">
-            <a href="https://www.linkedin.com/in/utsavxsoni/" class="social-link" target="_blank">
-              <ion-icon name="logo-linkedin"></ion-icon>
-            </a>
-          </li>
-
-          <li class="social-item">
-            <a href="https://github.com/UTSAVSONI-94" class="social-link" target="_blank">
-              <ion-icon name="logo-github"></ion-icon>
-            </a>
-          </li>
-
-          <li class="social-item">
-            <a href="https://leetcode.com/u/utsav_soni_94/" class="social-link" target="_blank">
-              <ion-icon name="code-slash-outline"></ion-icon>
-            </a>
-          </li>
-
-        </ul>
-
-      </div>
-
-    </aside>
-
-
-
-
-
-    <!--
-      - #main-content
-    -->
-
-    <div class="main-content">
-
-      <!--
-        - #NAVBAR
-      -->
-
-      <nav class="navbar">
-
-        <ul class="navbar-list">
-
-          <li class="navbar-item">
-            <button class="navbar-link  active" data-nav-link>About</button>
-          </li>
-
-          <li class="navbar-item">
-            <button class="navbar-link" data-nav-link>Resume</button>
-          </li>
-
-          <li class="navbar-item">
-            <button class="navbar-link" data-nav-link>Portfolio</button>
-          </li>
-
-
-          <li class="navbar-item">
-            <button class="navbar-link" data-nav-link>Contact</button>
-          </li>
-
-        </ul>
-
-      </nav>
-
-
-
-
-
-      <!--
-        - #ABOUT
-      -->
-
-      <article class="about  active" data-page="about">
-
-        <header>
-          <h2 class="h2 article-title">About me</h2>
-        </header>
-
-        <section class="about-text">
-          <p>
-            I'm a final year undergraduate with a passion for solving complex problems and building
-            impactful digital solutions. I thrive on turning challenging ideas into elegant,
-            functional applications that make a real difference.
-          </p>
-
-          <p>
-            As a Full Stack Developer, I specialize in crafting end-to-end web applications using
-            modern technologies like React, Node.js, TypeScript, and MongoDB. I also integrate AI
-            into my frontend applications using tools like Google Gemini AI and Puter.js to build
-            intelligent, user-centric experiences — from AI-powered mock interviews to smart resume
-            analyzers and image generators. My problem-solving mindset, sharpened through competitive
-            programming on LeetCode, drives me to write clean, efficient code. I'm constantly
-            learning and eager to contribute to innovative projects that push the boundaries of
-            what's possible.
-          </p>
-        </section>
-
-
-        <!--
-          - service
-        -->
-
-        <section class="service">
-
-          <h3 class="h3 service-title">What i'm doing</h3>
-
-          <ul class="service-list">
-
-            <li class="service-item">
-
-              <div class="service-icon-box">
-                <img src="./assets/images/icon-design.svg
-                " alt="design icon" width="40">
-              </div>
-
-              <div class="service-content-box">
-                <h4 class="h4 service-item-title">Full Stack + AI Development</h4>
-
-                <p class="service-item-text">
-                  Building end-to-end web applications with AI integration — using React, Node.js,
-                  Express, MongoDB, and Google Gemini AI to create intelligent, AI-powered user experiences.
-                </p>
-              </div>
-
-            </li>
-
-            <li class="service-item">
-
-              <div class="service-icon-box">
-                <img src="./assets/images/icon-dev.svg" alt="Web development icon" width="40">
-              </div>
-
-              <div class="service-content-box">
-                <h4 class="h4 service-item-title">Problem Solving</h4>
-
-                <p class="service-item-text">
-                  500+ problems solved on LeetCode with a rating of 1639 (top 18% active coders).
-                </p>
-              </div>
-
-            </li>
-
-            <li class="service-item">
-
-              <div class="service-icon-box">
-                <img src="./assets/images/icon-app.svg" alt="mobile app icon" width="40">
-              </div>
-
-              <div class="service-content-box">
-                <h4 class="h4 service-item-title">Frontend Development</h4>
-
-                <p class="service-item-text">
-                  Creating responsive, modern UIs with React, TypeScript, and Tailwind CSS.
-                </p>
-              </div>
-
-            </li>
-
-            <li class="service-item">
-
-              <div class="service-icon-box">
-                <img src="./assets/images/icon-photo.svg" alt="camera icon" width="40">
-              </div>
-
-              <div class="service-content-box">
-                <h4 class="h4 service-item-title">Backend & APIs</h4>
-
-                <p class="service-item-text">
-                  Designing RESTful APIs with Node.js, Express.js, and database integration.
-                </p>
-              </div>
-
-            </li>
-
-          </ul>
-
-        </section>
-
-
-        <!--
-          - testimonials
-        -->
-
-        <!-- Testimonials and Clients sections removed - add back if needed -->
-
-      </article>
-
-
-
-
-
-      <!--
-        - #RESUME
-      -->
-
-      <article class="resume" data-page="resume">
-
-        <header>
-          <h2 class="h2 article-title">Resume</h2>
-          <a href="https://drive.google.com/file/d/10T1N6eJdgWmPvmnrTX7-YloN2UJd6AEa/view?usp=drive_link" target="_blank"
-            class="form-btn" style="display: inline-flex; margin-top: 15px; text-decoration: none;">
-            <ion-icon name="document-text-outline"></ion-icon>
-            <span>View Full Resume</span>
-          </a>
-        </header>
-
-        <section class="timeline">
-
-          <div class="title-wrapper">
-            <div class="icon-box">
-              <ion-icon name="book-outline"></ion-icon>
-            </div>
-
-            <h3 class="h3">Education</h3>
-          </div>
-
-          <ol class="timeline-list">
-
-            <li class="timeline-item">
-
-              <h4 class="h4 timeline-item-title">B.Tech – Electronics and Communications Engineering</h4>
-
-              <span>2022 — 2026</span>
-
-              <p class="timeline-text">
-                Jaypee Institute of Information Technology, Noida
-              </p>
-
-            </li>
-
-
-          </ol>
-
-        </section>
-
-        <section class="timeline">
-
-          <div class="title-wrapper">
-            <div class="icon-box">
-              <ion-icon name="briefcase-outline"></ion-icon>
-            </div>
-
-            <h3 class="h3">Projects</h3>
-          </div>
-
-          <ol class="timeline-list">
-
-            <li class="timeline-item">
-
-              <h4 class="h4 timeline-item-title">InterviewBuddy</h4>
-
-              <span>React, TypeScript, Firebase, Google Gemini AI</span>
-
-              <p class="timeline-text">
-                AI-powered mock interview platform with personalized interviews, role-specific questions,
-                and AI-driven feedback. Features modern UI with 3D Spline visuals and Clerk authentication.
-              </p>
-
-            </li>
-
-            <li class="timeline-item">
-
-              <h4 class="h4 timeline-item-title">Resumind</h4>
-
-              <span>React, React Router v7, TypeScript, Tailwind CSS, Puter.js, Google Gemini</span>
-
-              <p class="timeline-text">
-                AI-powered resume analyzer that provides intelligent feedback, ATS compatibility scores,
-                and actionable suggestions to help users optimize their resumes for job applications.
-              </p>
-
-            </li>
-
-            <li class="timeline-item">
-
-              <h4 class="h4 timeline-item-title">Gym Workout Tracker</h4>
-
-              <span>React.js, Node.js, MongoDB, Express.js</span>
-
-              <p class="timeline-text">
-                Full-stack workout tracking app with backend analytics to calculate calories burned,
-                frequency patterns, and session anomalies. RESTful APIs with robust error handling.
-              </p>
-
-            </li>
-
-            <li class="timeline-item">
-
-              <h4 class="h4 timeline-item-title">AI Image Generator</h4>
-
-              <span>React.js, Node.js, MongoDB, Express.js</span>
-
-              <p class="timeline-text">
-                AI-powered image generator allowing users to create, share, and explore images via text prompts.
-                Community features for sharing creations and collaborative engagement.
-              </p>
-
-            </li>
-
-          </ol>
-
-        </section>
-
-        <section class="skill">
-
-          <h3 class="h3 skills-title">My skills</h3>
-
-          <ul class="skills-list content-card">
-
-            <li class="skills-item">
-              <div class="title-wrapper">
-                <h5 class="h5" style="color: #ffc107; font-weight: 600;">⭐ Data Structures & Algorithms</h5>
-              </div>
-            </li>
-
-            <li class="skills-item">
-              <div class="title-wrapper">
-                <h5 class="h5">Core CS Concepts</h5>
-              </div>
-            </li>
-
-            <li class="skills-item">
-              <div class="title-wrapper">
-                <h5 class="h5">React.js</h5>
-              </div>
-            </li>
-
-            <li class="skills-item">
-              <div class="title-wrapper">
-                <h5 class="h5">TypeScript</h5>
-              </div>
-            </li>
-
-            <li class="skills-item">
-              <div class="title-wrapper">
-                <h5 class="h5">Node.js</h5>
-              </div>
-            </li>
-
-            <li class="skills-item">
-              <div class="title-wrapper">
-                <h5 class="h5">Express.js</h5>
-              </div>
-            </li>
-
-            <li class="skills-item">
-              <div class="title-wrapper">
-                <h5 class="h5">MongoDB</h5>
-              </div>
-            </li>
-
-            <li class="skills-item">
-              <div class="title-wrapper">
-                <h5 class="h5">Firebase</h5>
-              </div>
-            </li>
-
-            <li class="skills-item">
-              <div class="title-wrapper">
-                <h5 class="h5">Google Gemini AI</h5>
-              </div>
-            </li>
-
-            <li class="skills-item">
-              <div class="title-wrapper">
-                <h5 class="h5">Tailwind CSS</h5>
-              </div>
-            </li>
-
-            <li class="skills-item">
-              <div class="title-wrapper">
-                <h5 class="h5">Git & GitHub</h5>
-              </div>
-            </li>
-
-            <li class="skills-item">
-              <div class="title-wrapper">
-                <h5 class="h5">Puter.js</h5>
-              </div>
-            </li>
-
-          </ul>
-
-        </section>
-
-      </article>
-
-
-
-
-
-      <!--
-        - #PORTFOLIO
-      -->
-
-      <article class="portfolio" data-page="portfolio">
-
-        <header>
-          <h2 class="h2 article-title">Portfolio</h2>
-        </header>
-
-        <section class="projects">
-
-          <ul class="filter-list">
-
-            <li class="filter-item">
-              <button class="active" data-filter-btn>All</button>
-            </li>
-
-            <li class="filter-item">
-              <button data-filter-btn>Web development</button>
-            </li>
-
-          </ul>
-
-          <div class="filter-select-box">
-
-            <button class="filter-select" data-select>
-
-              <div class="select-value" data-selecct-value>Select category</div>
-
-              <div class="select-icon">
-                <ion-icon name="chevron-down"></ion-icon>
-              </div>
-
-            </button>
-
-            <ul class="select-list">
-
-              <li class="select-item">
-                <button data-select-item>All</button>
-              </li>
-
-              <li class="select-item">
-                <button data-select-item>Web development</button>
-              </li>
-
-            </ul>
-
-          </div>
-
-          <ul class="project-list">
-
-            <li class="project-item  active" data-filter-item data-category="web development">
-              <a href="https://interviewbuddy-2107f.web.app" target="_blank">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets/images/project-1.png" alt="InterviewBuddy" loading="lazy">
-                </figure>
-
-                <h3 class="project-title">InterviewBuddy</h3>
-
-                <p class="project-category">React, TypeScript, Firebase, AI</p>
-
-              </a>
-            </li>
-
-            <li class="project-item  active" data-filter-item data-category="web development">
-              <a href="https://ai-resume-analyzer-km4m.onrender.com/" target="_blank">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets/images/project-4.png" alt="Resumind" loading="lazy">
-                </figure>
-
-                <h3 class="project-title">Resumind</h3>
-
-                <p class="project-category">React, TypeScript, Tailwind CSS, Puter.js, Google Gemini</p>
-
-              </a>
-            </li>
-
-            <li class="project-item  active" data-filter-item data-category="web development">
-              <a href="https://planfit-7oge.onrender.com" target="_blank">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets/images/project-2.png" alt="Gym Workout Tracker" loading="lazy">
-                </figure>
-
-                <h3 class="project-title">Gym Workout Tracker</h3>
-
-                <p class="project-category">React, Node.js, MongoDB</p>
-
-              </a>
-            </li>
-
-            <li class="project-item  active" data-filter-item data-category="web development">
-              <a href="https://text-to-img-g6pi.onrender.com" target="_blank">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets/images/project-3.png" alt="AI Image Generator" loading="lazy">
-                </figure>
-
-                <h3 class="project-title">AI Image Generator</h3>
-
-                <p class="project-category">React, Node.js, MongoDB, AI</p>
-
-              </a>
-            </li>
-
-          </ul>
-
-        </section>
-
-      </article>
-
-
-
-
-
-      <!--
-        - #CONTACT
-      -->
-
-      <article class="contact" data-page="contact">
-
-        <header>
-          <h2 class="h2 article-title">Contact</h2>
-        </header>
-
-        <section class="contact-form">
-
-          <h3 class="h3 form-title">Contact Form</h3>
-
-          <form action="https://formsubmit.co/utsavsonimrj@gmail.com" method="POST" class="form" data-form>
-
-            <input type="hidden" name="_subject" value="New Portfolio Contact Message">
-            <input type="hidden" name="_captcha" value="false">
-            <input type="hidden" name="_template" value="table">
-            <input type="text" name="_honey" style="display:none">
-
-            <div class="input-wrapper">
-              <input type="text" name="fullname" class="form-input" placeholder="Full name" required data-form-input>
-
-              <input type="email" name="email" class="form-input" placeholder="Email address" required data-form-input>
-            </div>
-
-            <textarea name="message" class="form-input" placeholder="Your Message" required data-form-input></textarea>
-
-            <button class="form-btn" type="submit" disabled data-form-btn>
-              <ion-icon name="paper-plane"></ion-icon>
-              <span>Send Message</span>
-            </button>
-
-          </form>
-
-        </section>
-
-      </article>
-
+<a class="skip" href="#main">Skip to content</a>
+<header class="shell header" id="top">
+  <a class="brand" href="#top"><span class="mark" aria-hidden="true">/</span><span>Utsav Soni</span></a>
+  <nav aria-label="Main navigation"><a href="#work">Work</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+</header>
+<main class="shell" id="main">
+  <section class="hero" aria-labelledby="intro-title">
+    <div>
+      <p class="label">Software Engineer</p>
+      <h1 id="intro-title">Hi, I’m<br><em>Utsav Soni.</em></h1>
+      <p class="intro" id="intro">I build AI-powered applications and full-stack systems using Python, FastAPI, React, and Node.js.</p>
+      <div class="hero-actions"><a class="button" href="#work">Explore work</a><a class="button button-secondary" href="https://drive.google.com/file/d/1VKjUggA2jnfcYHv1BXxttSBB-wgUlybb/view?usp=sharing">View résumé</a></div>
     </div>
+    <div class="hero-art" aria-hidden="true"><div class="orbit outer"></div><div class="orbit inner"></div><span class="orbit-dot"></span><span class="signature">/</span></div>
+  </section>
 
-  </main>
+  <section class="section" id="work" aria-labelledby="work-title">
+    <div class="section-head"><h2 id="work-title">Selected work</h2><p id="work-note">AI applications, backend APIs, and full-stack development</p></div>
+    <div class="projects">
+      <article class="project">
+        <div class="project-art" aria-hidden="true"><span>{ }</span></div>
+        <div class="project-body">
+          <h3>InterviewBuddy</h3>
+          <p class="stack">React · TypeScript · Vite · Tailwind CSS · Gemini API · Docker · AWS</p>
+          <ul>
+            <li>Engineered a fault-tolerant agentic AI pipeline with Gemini 2.5 Flash, automatic Gemini 2.5 Pro fallback, tool-call retries, 60-second timeouts, and exponential backoff with jitter.</li>
+            <li>Parsed structured JSON from model outputs with regular expressions, improving data processing efficiency by 30% for critical features.</li>
+            <li>Built a component-driven interview platform with lazy-loaded routes, shadcn/ui primitives, and an interactive 3D Spline WebGL landing page.</li>
+            <li>Containerized and deployed the application using Docker and AWS.</li>
+          </ul>
+          <div class="links"><a href="https://interviewbuddy-2107f.web.app">Live demo<span class="sr-only"> for InterviewBuddy</span></a></div>
+        </div>
+      </article>
+      <article class="project">
+        <div class="project-art" aria-hidden="true"><span>[ ]</span></div>
+        <div class="project-body">
+          <h3>Gym Workout Tracker</h3>
+          <p class="stack">React.js · Node.js · MongoDB · Express.js · JWT · Bcrypt</p>
+          <ul>
+            <li>Built a full-stack fitness tracker with a React frontend and an Express and MongoDB backend for real-time workout logging and analytics dashboards.</li>
+            <li>Developed RESTful endpoints with MVC separation, centralized error handling, Mongoose schema validation, and indexed queries for fast responses.</li>
+            <li>Secured user-specific routes with JWT authentication and Bcrypt password hashing.</li>
+          </ul>
+          <div class="links"><a href="https://planfit-7oge.onrender.com">Live demo<span class="sr-only"> for Gym Workout Tracker</span></a></div>
+        </div>
+      </article>
+    </div>
+  </section>
 
+  <section class="section" id="about" aria-labelledby="about-title">
+    <div class="section-head"><h2 id="about-title">About</h2></div>
+    <p class="bio">I have a foundation in data structures and algorithms and hands-on experience designing agentic AI pipelines with tool use, structured output parsing, and retrieval-augmented generation (RAG). I write backend code and build projects from prototype through deployment. I’m based in Noida, Uttar Pradesh.</p>
+    <div class="about-grid profile-grid">
+      <div>
+        <h3>Experience</h3>
+        <p><strong>Software Development Intern</strong><br>Deciphers IT Private Solutions Limited<br>Noida · July–October 2026</p>
+        <ul>
+          <li>Integrated REST APIs across system modules to reduce response latency and improve backend processing efficiency.</li>
+          <li>Implemented RAG pipelines to improve context-aware responses for downstream applications.</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Education</h3>
+        <p><strong>Jaypee Institute of Information Technology</strong><br>B.Tech in Electronics and Communications Engineering<br>Noida, Uttar Pradesh · 2026</p>
+        <h3 class="next-heading">Achievements</h3>
+        <ul>
+          <li>Earned Codeforces Specialist with a peak rating of 1507.</li>
+          <li>Solved 650+ LeetCode problems and reached a rating of 1707, in the top 13% of active coders.</li>
+          <li>Placed 3rd in the CODEBURN coding challenge organized by JIIT Sector 128.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
 
+  <section class="section" id="skills" aria-labelledby="skills-title">
+    <div class="section-head"><h2 id="skills-title">Skills</h2></div>
+    <dl class="about-grid skills-grid">
+      <div><dt>Languages</dt><dd>Python, C++, TypeScript, JavaScript, HTML, CSS</dd></div>
+      <div><dt>Frameworks &amp; libraries</dt><dd>FastAPI, React.js, Node.js, Express.js, Tailwind CSS, shadcn/ui</dd></div>
+      <div><dt>AI &amp; data</dt><dd>LangChain, RAG, vector databases, prompt engineering, Pandas, NumPy</dd></div>
+      <div><dt>Databases</dt><dd>PostgreSQL, MongoDB, MySQL</dd></div>
+      <div><dt>Tools &amp; platforms</dt><dd>Git/GitHub, Docker, AWS, Render</dd></div>
+      <div><dt>Concepts</dt><dd>Data structures and algorithms, REST APIs, OOP, DBMS</dd></div>
+    </dl>
+  </section>
 
-
-
-
-  <!--
-    - custom js link
-  -->
-  <script src="./assets/js/script.js"></script>
-
-  <!--
-    - ionicon link
-  -->
-  <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
-  <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
-
+  <section class="section contact" id="contact" aria-labelledby="contact-title">
+    <div><p class="label">Contact</p><h2 id="contact-title">Let’s talk.</h2></div>
+    <div>
+      <div class="links contact-direct">
+        <a href="mailto:utsavsonimrj@gmail.com">utsavsonimrj@gmail.com</a>
+        <a href="tel:+919794430042">+91 9794430042</a>
+      </div>
+      <div class="links">
+        <a href="https://linkedin.com/in/utsavxsoni">LinkedIn</a>
+        <a href="https://github.com/UTSAVSONI-94">GitHub</a>
+        <a href="https://leetcode.com/utsav_soni_94">LeetCode</a>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="shell footer"><span>Utsav Soni</span><a href="#top">Back to top</a></footer>
 </body>
-
 </html>
